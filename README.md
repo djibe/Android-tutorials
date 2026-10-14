@@ -46,6 +46,7 @@ Enjoy, djibe.
   - [Sony Xperia 5 (Bahamut)](#sony-xperia-5-bahamut)
   - [Sony Xperia S](#sony-xperia-s)
   - [Sony Xperia SP](#sony-xperia-sp)
+  - [Sony Xperia XA2](#sony-xperia-xa2)
   - [Sony Xperia Z2](#sony-xperia-z2)
   - [Sony Xperia Tablet Z LTE/Pollux or Wi-Fi/Pollux\_windy](#sony-xperia-tablet-z-ltepollux-or-wi-fipollux_windy)
   - [Sony Xperia Z2 Tablet LTE/Castor or Wi-Fi/Castor\_windy](#sony-xperia-z2-tablet-ltecastor-or-wi-ficastor_windy)
@@ -749,6 +750,25 @@ What you will learn:
 - Install and use TWRP recovery
 - Flash permanent recovery with FOTAkernel
 - Install Android 10 Q
+- Get root access with Magisk
+
+---
+
+## Sony Xperia XA2
+
+You can upgrade your Sony Xperia XA2 (pioneer) from any version to Android 17 / LineageOS 24.
+
+Tutorial is here: <https://xdaforums.com/t/guide-tutorial-howto-sony-xperia-xa2-stock-to-android-17.4805057/>
+
+What you will learn:
+
+- Install latest official firmware (Android 9)
+- Unlock Sony bootloader
+- Use fastboot
+- Flash A/B partitions
+- Install and use LineageOS recovery
+- Use ADB sideload
+- Install Android 17
 - Get root access with Magisk
 
 ---
