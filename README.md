@@ -115,7 +115,7 @@ What you will learn:
 - Install Android 11
 - Get root access with Magisk
 
-iFixit ✅
+iFixit ✅ Backup 20240121
 
 ---
 
@@ -134,7 +134,7 @@ What you will learn:
 - Install Android 7.1 Nougat
 - Get root access with Magisk
 
-iFixit ✅
+iFixit ✅ Backup 20210313
 
 ---
 
@@ -171,7 +171,7 @@ What you will learn:
 - Install and use LineageOS recovery
 - Install Android 15
 
-iFixit ✅
+iFixit ✅ Backup 20261017
 
 ---
 
@@ -397,6 +397,8 @@ What you will learn:
 - Use fastboot
 - Install and use TWRP recovery
 - Install Android 9 and Google Apps
+
+Backup 20210208
 
 ---
 
@@ -770,6 +772,8 @@ What you will learn:
 - Use ADB sideload
 - Install Android 17
 - Get root access with Magisk
+
+Backup: 20261105
 
 ---
 
