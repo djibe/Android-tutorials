@@ -57,6 +57,7 @@ Enjoy, djibe.
   - [Xiaomi Redmi 3S/3X (land)](#xiaomi-redmi-3s3x-land)
   - [Xiaomi Redmi 7A (pine)](#xiaomi-redmi-7a-pine)
   - [Xiaomi Redmi 8 (olive)](#xiaomi-redmi-8-olive)
+  - [Xiaomi Redmi 9 (lancelot)](#xiaomi-redmi-9-lancelot)
   - [Xiaomi Redmi Note 4/4X (mido, Snapdragon SOC)](#xiaomi-redmi-note-44x-mido-snapdragon-soc)
 
 ---
@@ -951,6 +952,28 @@ What you will learn:
 - Install Android 16
 - Install BitGApps
 - Root with Magisk
+
+Backup 20261212
+
+TODO: update
+
+---
+
+## Xiaomi Redmi 9 (lancelot)
+
+You can upgrade your Xiaomi Redmi 9 from stock to Android 17 / LineageOS 24.
+
+Tutorial is here: <https://xdaforums.com/t/guide-tutorial-howto-xiaomi-redmi-9-stock-to-android-17.4812682/>
+
+What you will learn:
+
+- Unlock Xiaomi bootloader
+- Flash and use LOS recovery
+- Use fastboot and adb
+- Install Android 17
+- Install MindTheGApps
+
+Backup 20261212
 
 ---
 
