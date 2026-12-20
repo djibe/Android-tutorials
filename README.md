@@ -914,9 +914,9 @@ What you will learn:
 - Install BitGApps
 - Root with Magisk
 
-Everything to restore a bricked Redmi 3S:3X: <https://xdaforums.com/t/repair-a-bricked-xiaomi-redmi-3s-or-3x.4742047/>
+Everything to restore a bricked Redmi 3S/3X: <https://xdaforums.com/t/repair-a-bricked-xiaomi-redmi-3s-or-3x.4742047/>
 
-TODO: Android 16
+TODO: Android 17
 
 ---
 
@@ -936,26 +936,27 @@ What you will learn:
 - Install BitGApps
 - Root with Magisk
 
+Backup: TODO:
+
 ---
 
 ## Xiaomi Redmi 8 (olive)
 
-You can upgrade your Xiaomi Redmi 8 from stock to Android 16 / LineageOS 23.2.
+You can upgrade your Xiaomi Redmi 8 from stock to Android 17 / LineageOS 24.
 
-Tutorial is here: <https://xdaforums.com/t/guide-tutorial-howto-xiaomi-redmi-8-stock-to-android-16.4794196/>
+Tutorial is here: <https://xdaforums.com/t/guide-tutorial-howto-xiaomi-redmi-8-stock-to-android-17.4794196/>
 
 What you will learn:
 
 - Unlock Xiaomi bootloader
 - Flash and use LOS recovery
 - Use fastboot and adb
-- Install Android 16
+- Install Android 17
 - Install BitGApps
 - Root with Magisk
 
-Backup 20261212
-
-TODO: update
+Backup 24 20261017
+Backup 23.2 20261212
 
 ---
 
@@ -972,6 +973,7 @@ What you will learn:
 - Use fastboot and adb
 - Install Android 17
 - Install MindTheGApps
+- Magisk root crashed everything
 
 Backup 20261212
 
