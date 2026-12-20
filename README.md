@@ -28,6 +28,7 @@ Enjoy, djibe.
   - [Motorola Moto G5 (cedric)](#motorola-moto-g5-cedric)
   - [Nvidia Shield Tablet K1 (shieldtablet)](#nvidia-shield-tablet-k1-shieldtablet)
   - [OnePlus OnePlus 2](#oneplus-oneplus-2)
+  - [Samsung Galaxy A21s](#samsung-galaxy-a21s)
   - [Samsung Galaxy Note 3](#samsung-galaxy-note-3)
   - [Samsung Galaxy Grand Prime G531F](#samsung-galaxy-grand-prime-g531f)
   - [Samsung Galaxy S i9000](#samsung-galaxy-s-i9000)
@@ -417,8 +418,24 @@ What you will learn:
 - Backup partitions - Nandroid backup
 - Flash and use TWRP recovery
 - Install Android 13
-- Root to use Netflix, Disney ...
-- Set Dark mode for better battery
+- Root with Magisk
+
+---
+
+## Samsung Galaxy A21s
+
+You can upgrade your Samsung Galaxy A21s (beyond1lte) from stock to Android 17 / LineageOS 24.
+
+Tutorial is here: <https://xdaforums.com/t/guide-tutorial-howto-samsung-galaxy-a21s-stock-to-android-17.4813800/>
+
+What you will learn:
+
+- Unlock bootloader
+- Flash your phone with samloader
+- Flash and use LineageOS Recovery
+- Sideload zipfiles
+- Install Android 17
+- Root with Magisk
 
 ---
 
