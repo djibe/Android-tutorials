@@ -437,6 +437,8 @@ What you will learn:
 - Install Android 17
 - Root with Magisk
 
+Backup 20261215
+
 ---
 
 ## Samsung Galaxy Note 3
@@ -953,7 +955,7 @@ What you will learn:
 - Install BitGApps
 - Root with Magisk
 
-Backup: TODO:
+Backup eOS 20261118
 
 ---
 
@@ -972,7 +974,7 @@ What you will learn:
 - Install BitGApps
 - Root with Magisk
 
-Backup 24 20261017
+Backup 24 20261017  
 Backup 23.2 20261212
 
 ---
@@ -1011,4 +1013,4 @@ What you will learn:
 - Install MindTheGApps
 - Get root access with Magisk
 
-TODO: Android 16
+Backup 15 20250601
